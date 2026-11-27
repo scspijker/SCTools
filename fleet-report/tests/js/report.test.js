@@ -93,7 +93,8 @@ test("an incomplete Fleetview retains a ready pledge and flags the mismatch", ()
     snapshot,
   });
   assert.match(report.markdown, /- Aegis Eclipse/);
-  assert.match(report.markdown, /flight-ready pledge absent from Fleetview; included based on Ships CSV/);
+  assert.ok(report.diagnostics.some(({ message }) => message.includes("flight-ready pledge absent from Fleetview; included based on Ships CSV")));
+  assert.doesNotMatch(report.markdown, /Needs review|absent from Fleetview/);
   assert.doesNotMatch(report.markdown, /No Fleetview supplied/);
 });
 
@@ -106,7 +107,8 @@ test("hangar ships remain available when Fleetview contains chain targets instea
   });
   assert.match(report.markdown, /- RSI Constellation Mk V Centaurus/);
   assert.match(report.markdown, /- Drake Vulture/);
-  assert.match(report.markdown, /RSI Galaxy: Fleetview-only entry/);
+  assert.ok(report.diagnostics.some(({ message }) => message.includes("RSI Galaxy: Fleetview-only entry")));
+  assert.doesNotMatch(report.markdown, /Needs review|Fleetview-only entry/);
 });
 
 test("Fleetview's shortened Centaurus name matches the Mk V pledge", () => {
@@ -117,7 +119,7 @@ test("Fleetview's shortened Centaurus name matches the Mk V pledge", () => {
     snapshot: publicSnapshot,
   });
   assert.match(report.markdown, /- RSI Constellation Mk V Centaurus/);
-  assert.doesNotMatch(report.markdown, /absent from Fleetview|Fleetview-only entry/);
+  assert.ok(!report.diagnostics.some(({ message }) => /absent from Fleetview|Fleetview-only entry/.test(message)));
   const registry = new Registry(publicSnapshot);
   assert.notEqual(registry.resolve("Constellation Mk IV Centaurus"), registry.resolve("Constellation Mk V Centaurus"));
 });

@@ -34,6 +34,6 @@ export function generateReport({ ships = null, fleet = null, savedChains = null,
   const { chains, warnings } = calculateChains(savedChains ?? [], pledges, registry, account);
   for (const message of new Set(warnings)) addDiagnostic(message, "log");
 
-  const markdown = renderReport({ available, concepts, diagnostics, chains, hasChainsFile: savedChains !== null, snapshot, header }, registry);
+  const markdown = renderReport({ available, concepts, chains, hasChainsFile: savedChains !== null, snapshot, header }, registry);
   return { markdown, diagnostics };
 }

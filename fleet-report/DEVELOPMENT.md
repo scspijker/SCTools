@@ -198,8 +198,7 @@ Other HTTP errors are not retried by the backoff handler.
   and Saved Chains are optional. A multi-account ships CSV requires a selection.
 - Selected roles produce the report header in preference order. Role choices and
   order are stored in browser localStorage. Export files remain in memory.
-  Warnings marked for the report appear
-  in its review section. Execution-only warnings stay outside copied Markdown.
+  Warnings appear in the application, outside copied Markdown.
 - Registry fallback names do not establish ownership. Do not infer shared CCU
   inventory across chains because the export does not identify individual CCUs.
 - The updater fetches all sources on each invocation. It validates the complete

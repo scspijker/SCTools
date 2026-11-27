@@ -38,7 +38,7 @@ function chainLine(chain) {
   return `- ${escapeMarkdown(chain.label)} (${parts.join("; ")})`;
 }
 
-export function renderReport({ available, concepts, diagnostics, chains, hasChainsFile, snapshot, header }, registry) {
+export function renderReport({ available, concepts, chains, hasChainsFile, snapshot, header }, registry) {
   const lines = [];
   if (strip(header)) lines.push(stripEnd(header), "");
   lines.push("# Available Ships (pledges, loaners and included craft)");
@@ -68,12 +68,6 @@ export function renderReport({ available, concepts, diagnostics, chains, hasChai
   lines.push(...[...concepts].sort(compareShips).map((item) => shipLine(item, registry)));
   if (!concepts.length) lines.push("- None confirmed in the supplied data.");
 
-  const review = new Set(diagnostics
-    .filter(({ destination }) => destination === "report" || destination === "both")
-    .map((diagnostic) => diagnostic.message));
-  if (review.size) {
-    lines.push("", "# Needs review", "", ...Array.from(review, (message) => `- ${escapeMarkdown(message)}`));
-  }
   const dataNotes = REPORT_SOURCES.map(([label, url, name]) => `[${label}](${url}): ${checkedDate(snapshot[name])}`);
   lines.push("", "### Sources", "", "Generated with [BEIC Fleet Report](https://files.robinblitz.tv/beic/tools/fleet-report/)", dataNotes.join(" | "), "");
   return lines.join("\n");
