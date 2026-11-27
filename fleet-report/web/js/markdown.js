@@ -56,7 +56,7 @@ export function renderReport({ available, concepts, diagnostics, chains, hasChai
   for (const category of new Set([...DEFAULT_CATEGORIES, ...grouped.keys()])) {
     const items = grouped.get(category);
     if (!items?.length) continue;
-    lines.push("", `## ${category}`, "", ...items.sort(compareShips).map((item) => shipLine(item, registry)));
+    lines.push(`## ${category}`, "", ...items.sort(compareShips).map((item) => shipLine(item, registry)));
   }
   if (!available.length) lines.push("", "No ships confirmed available from the supplied data.");
 
@@ -75,6 +75,6 @@ export function renderReport({ available, concepts, diagnostics, chains, hasChai
     lines.push("", "# Needs review", "", ...Array.from(review, (message) => `- ${escapeMarkdown(message)}`));
   }
   const dataNotes = REPORT_SOURCES.map(([label, url, name]) => `[${label}](${url}): ${checkedDate(snapshot[name])}`);
-  lines.push("", "# Data notes", "", dataNotes.join(" | "), "");
+  lines.push("", "### Sources", "", "Generated with [BEIC Fleet Report](https://files.robinblitz.tv/beic/tools/fleet-report/)", dataNotes.join(" | "), "");
   return lines.join("\n");
 }

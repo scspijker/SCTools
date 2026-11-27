@@ -1,5 +1,4 @@
 # Available Ships (pledges, loaners and included craft)
-
 ## Combat
 
 - Aegis Eclipse
@@ -12,6 +11,7 @@
 
 - None confirmed in the supplied data.
 
-# Data notes
+### Sources
 
+Generated with [BEIC Fleet Report](https://files.robinblitz.tv/beic/tools/fleet-report/)
 [Ships](https://robertsspaceindustries.com/en/ship-matrix): 2026-11-27 | [Loaners](https://support.robertsspaceindustries.com/hc/en-us/articles/360003093114-Loaner-Ship-Matrix): 2026-11-27 | [Included craft](https://support.robertsspaceindustries.com/hc/en-us/articles/4408770370455-Included-Vessels-Snub-Fighters-and-Rovers): 2026-11-27

@@ -146,10 +146,12 @@ select { margin-top: 5px; font-size: .84rem; }
 .report :is(h1, h2, h3, h4, h5, h6) { margin: 1.3em 0 .35em; line-height: 1.25; }
 .report h1 { font-size: 1.5rem; }
 .report h2 { color: var(--accent); font-size: 1.07rem; }
+.report :is(ul, ol) + h2 { margin-top: .45em; }
 .report > :first-child { margin-top: 0; }
 .report ul, .report ol { padding-inline-start: 1.45em; }
 .report li { margin: .18em 0; }
 .report p { margin: .45em 0 .75em; }
+.report > p:last-child { font-size: .8em; color: var(--muted); }
 .report blockquote { margin-inline: 0; padding-inline: 12px; border-inline-start: 2px solid var(--border); color: var(--muted); }
 .report code, .report pre { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; background: var(--panel); border-radius: 5px; }
 .report code { padding: .1em .25em; }
