@@ -22,7 +22,7 @@ function shipLine(item, registry) {
   let suffix = item.count > 1 ? ` x${item.count}` : "";
   if (item.kind !== "pledge") {
     const sources = item.sources.map((source) => escapeMarkdown(registry.info(source).name)).join(", ");
-    suffix += ` (*${item.kind}: ${sources}*)`;
+    suffix += ` (*${item.kind === "loaner" ? "loaner for" : `${item.kind}:`} ${sources}*)`;
   }
   return `- ${escapeMarkdown(registry.display(item.name))}${suffix}`;
 }

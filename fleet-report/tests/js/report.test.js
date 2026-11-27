@@ -108,3 +108,16 @@ test("hangar ships remain available when Fleetview contains chain targets instea
   assert.match(report.markdown, /- Drake Vulture/);
   assert.match(report.markdown, /RSI Galaxy: Fleetview-only entry/);
 });
+
+test("Fleetview's shortened Centaurus name matches the Mk V pledge", () => {
+  const publicSnapshot = JSON.parse(readFileSync(new URL("../../web/data/ship-data.json", import.meta.url)));
+  const report = generateReport({
+    ships: parseShips("name,place\nConstellation Mk V Centaurus,hangar"),
+    fleet: parseFleet('[{"name":"constellation centaurus","type":"ship"}]'),
+    snapshot: publicSnapshot,
+  });
+  assert.match(report.markdown, /- RSI Constellation Mk V Centaurus/);
+  assert.doesNotMatch(report.markdown, /absent from Fleetview|Fleetview-only entry/);
+  const registry = new Registry(publicSnapshot);
+  assert.notEqual(registry.resolve("Constellation Mk IV Centaurus"), registry.resolve("Constellation Mk V Centaurus"));
+});

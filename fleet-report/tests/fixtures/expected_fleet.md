@@ -9,29 +9,29 @@
 ## Combat
 
 - Aegis Eclipse
-- Anvil Arrow (*loaner: Arrastra*)
+- Anvil Arrow (*loaner for Arrastra*)
 - Anvil Asgard
 - Kruger L-22 Alpha Wolf x2
-- Mirai Guardian QI (*loaner: Mantis*)
+- Mirai Guardian QI (*loaner for Mantis*)
 - Origin M80
 - RSI Mantis
 - RSI Perseus
-- Tumbril Cyclone (*loaner: 600i Explorer*)
+- Tumbril Cyclone (*loaner for 600i Explorer*)
 ## Industrial
 
-- Argo MOLE (*loaner: Arrastra*)
+- Argo MOLE (*loaner for Arrastra*)
 - Argo MOTH
 ## Transport
 
 - Argo RAFT
-- Consolidated Outland Nomad (*loaner: Pioneer*)
-- Drake Caterpillar (*loaner: Pioneer*)
+- Consolidated Outland Nomad (*loaner for Pioneer*)
+- Drake Caterpillar (*loaner for Pioneer*)
 - Gatac Railen
-- MISC Reliant Kore (*loaner: Odyssey*)
+- MISC Reliant Kore (*loaner for Odyssey*)
 - RSI Hermes
 ## Exploration
 
-- Anvil Carrack (*loaner: Odyssey*)
+- Anvil Carrack (*loaner for Odyssey*)
 - Origin 600i Explorer
 ## Ground Vehicles
 

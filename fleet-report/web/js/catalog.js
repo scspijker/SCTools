@@ -142,6 +142,11 @@ const manufacturerPrefixes = Object.keys(MANUFACTURERS)
   .sort((a, b) => b.length - a.length)
   .map(casefold);
 
+// Fleetview can use a shorter name than the current public catalog.
+const CATALOG_ALIASES = {
+  "Constellation Mk V Centaurus": ["Constellation Centaurus"],
+};
+
 export function key(name) {
   let normalized = strip(casefold(name.normalize("NFKC")));
   for (const prefix of manufacturerPrefixes) {
@@ -205,6 +210,7 @@ export class Registry {
     this.#aliases.set(canonical, canonical);
     this.#aliases.set(key(row.display ?? row.name), canonical);
     for (const alias of row.aliases ?? []) this.#aliases.set(key(alias), canonical);
+    for (const alias of CATALOG_ALIASES[row.name] ?? []) this.#aliases.set(key(alias), canonical);
   }
 
   remember(name) {

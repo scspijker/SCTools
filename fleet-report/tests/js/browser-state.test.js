@@ -23,7 +23,7 @@ test("live input changes drive Markdown, optional files can be removed, and erro
   state.setHeader(readFixture("header.md").toString("utf8"));
   const original = state.current().result.markdown;
   assert.equal(original, readFixture("expected_fleet.md").toString("utf8"));
-  assert.match(renderPreview(original), /<em>loaner: Arrastra<\/em>/);
+  assert.match(renderPreview(original), /<em>loaner for Arrastra<\/em>/);
 
   state.setHeader("## Pilot assignments\n\n- **Lead**");
   assert.match(renderPreview(state.current().result.markdown), /<h2>Pilot assignments<\/h2><ul><li><strong>Lead<\/strong>/);

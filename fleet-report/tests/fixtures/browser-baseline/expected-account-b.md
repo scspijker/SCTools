@@ -1,7 +1,7 @@
 # Available Ships (pledges, loaners and included craft)
 ## Combat
 
-- Mirai Guardian QI (*loaner: Mantis*)
+- Mirai Guardian QI (*loaner for Mantis*)
 - RSI Mantis
 
 # CCU chains
