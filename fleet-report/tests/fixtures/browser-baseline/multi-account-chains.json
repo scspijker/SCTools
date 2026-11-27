@@ -1,0 +1,22 @@
+{
+  "chains": [
+    {
+      "fromShipName": "Eclipse",
+      "toShipName": "Perseus",
+      "options": {"account": "Account A"},
+      "chain": [
+        {"name": "Eclipse", "pledgeId": 201, "origin": "hangar"},
+        {"shipFrom": "Eclipse", "shipTo": "Perseus", "origin": "upgrades", "hangarCount": 1, "savings": 10}
+      ]
+    },
+    {
+      "fromShipName": "Mantis",
+      "toShipName": "Odyssey",
+      "options": {"account": "Account B"},
+      "chain": [
+        {"name": "Mantis", "pledgeId": "203", "origin": "hangar"},
+        {"shipFrom": "Mantis", "shipTo": "Odyssey", "origin": "upgrades", "hangarCount": 1, "savings": 10}
+      ]
+    }
+  ]
+}

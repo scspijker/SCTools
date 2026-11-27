@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Create an organisation fleet report from your CCU Game exports.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Fleet Report · CCU Game tools</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./js/app.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <div class="brand"><span class="brand-mark" aria-hidden="true"></span>Fleet Report</div>
+      <a id="guide-link" class="guide-link" href="#export-help">Export guide <span aria-hidden="true">↘</span></a>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="intro">
+      <div>
+        <h1>Build your fleet report</h1>
+        <p>Turn your CCU Game exports into a Markdown post for your organisation.</p>
+      </div>
+      <p id="snapshot-status" class="data-status" role="status">Loading RSI data…</p>
+    </div>
+
+    <noscript><p class="message error">Enable JavaScript to read your exports and generate a report.</p></noscript>
+    <p id="snapshot-error" class="message error" role="alert" hidden></p>
+
+    <details id="export-help" class="export-guide">
+      <summary>
+        <span class="guide-summary-title">How to export from CCU Game</span>
+        <span class="guide-summary-hint">Find the right files and settings</span>
+      </summary>
+      <div class="guide-grid">
+        <section class="guide-card" aria-labelledby="guide-ships">
+          <div class="guide-card-body">
+            <div class="guide-card-heading"><h3 id="guide-ships">Ships CSV</h3><span class="file-tag required">Required</span></div>
+            <p>Open <strong>Your Items → Ships</strong>, then select <strong>Export as CSV</strong>.</p>
+            <ul class="guide-settings" aria-label="Ships export settings">
+              <li>Saved CCU chains <strong>Off</strong></li><li>Hangar <strong>On</strong></li><li>Buyback <strong>Off</strong></li>
+            </ul>
+          </div>
+          <img src="./images/ships.png" alt="Ships export button and filter settings" loading="lazy">
+        </section>
+        <section class="guide-card" aria-labelledby="guide-fleet">
+          <div class="guide-card-body">
+            <div class="guide-card-heading"><h3 id="guide-fleet">Fleetview JSON</h3><span class="file-tag">Optional</span></div>
+            <p>Open <strong>Your Items → Fleet</strong>, then select <strong>Download fleetview.json</strong>.</p>
+            <ul class="guide-settings" aria-label="Fleetview export settings">
+              <li>Saved CCU chains <strong>Off</strong></li><li>Hangar <strong>On</strong></li><li>Loaner <strong>On</strong></li>
+            </ul>
+          </div>
+          <img src="./images/fleet_export.png" alt="Fleet export button and filter settings" loading="lazy">
+        </section>
+        <section class="guide-card" aria-labelledby="guide-chains">
+          <div class="guide-card-body">
+            <div class="guide-card-heading"><h3 id="guide-chains">Saved Chains JSON</h3><span class="file-tag">Optional</span></div>
+            <p>Open <strong>Saved Chains</strong> and select the download arrow in the top right.</p>
+          </div>
+          <img class="guide-image-wide" src="./images/saved_chains.png" alt="Saved Chains download button" loading="lazy">
+        </section>
+      </div>
+    </details>
+
+    <div class="workspace">
+      <section class="panel inputs-panel" aria-labelledby="inputs-heading">
+        <h2 id="inputs-heading">Report inputs</h2>
+        <div class="file-list">
+          <div class="file-row" data-export="ships">
+            <label class="file-label" for="ships-file">Ships CSV <span class="file-tag required">Required</span></label>
+            <input id="ships-file" type="file" accept=".csv,text/csv" hidden>
+            <p id="ships-status" class="file-status" aria-live="polite">No file selected</p>
+            <div class="file-actions">
+              <button type="button" class="button choose" aria-label="Choose Ships CSV" aria-describedby="ships-status">Choose file</button>
+              <button type="button" class="text-button remove" aria-label="Remove Ships CSV" hidden>Remove</button>
+            </div>
+          </div>
+
+          <div id="account-field" class="account-field" hidden>
+            <label for="account">Account</label>
+            <select id="account" aria-describedby="account-help">
+              <option value="">Select an account</option>
+            </select>
+            <p id="account-help" class="field-help">Use a Fleetview export from the same account.</p>
+          </div>
+
+          <div class="file-row" data-export="fleet">
+            <label class="file-label" for="fleet-file">Fleetview JSON <span class="file-tag">Optional</span></label>
+            <input id="fleet-file" type="file" accept=".json,application/json" hidden>
+            <p id="fleet-status" class="file-status" aria-live="polite">No file selected</p>
+            <div class="file-actions">
+              <button type="button" class="button choose" aria-label="Choose Fleetview JSON" aria-describedby="fleet-status">Choose file</button>
+              <button type="button" class="text-button remove" aria-label="Remove Fleetview JSON" hidden>Remove</button>
+            </div>
+          </div>
+
+          <div class="file-row" data-export="chains">
+            <label class="file-label" for="chains-file">Saved Chains JSON <span class="file-tag">Optional</span></label>
+            <input id="chains-file" type="file" accept=".json,application/json" hidden>
+            <p id="chains-status" class="file-status" aria-live="polite">No file selected</p>
+            <div class="file-actions">
+              <button type="button" class="button choose" aria-label="Choose Saved Chains JSON" aria-describedby="chains-status">Choose file</button>
+              <button type="button" class="text-button remove" aria-label="Remove Saved Chains JSON" hidden>Remove</button>
+            </div>
+          </div>
+        </div>
+
+        <fieldset class="roles-field" aria-describedby="roles-help">
+          <legend>Preferred roles <span class="file-tag">Optional</span></legend>
+          <p id="roles-help" class="field-help">Select the roles you enjoy <strong>most</strong> and rearrange to set your preference.</p>
+          <ol id="roles-list" class="roles-list"></ol>
+          <p id="roles-storage" class="field-help" role="status">Saved in this browser.</p>
+        </fieldset>
+        <p class="privacy-note"><span class="lock-icon" aria-hidden="true"></span>Your exports stay on this device.</p>
+      </section>
+
+      <section class="panel preview-panel" aria-labelledby="preview-heading">
+        <div class="preview-bar">
+          <h2 id="preview-heading">Live preview</h2>
+          <div class="output-actions">
+            <button id="copy" type="button" class="button" disabled>Copy Markdown</button>
+            <button id="download" type="button" class="button primary" disabled>Download fleet.md</button>
+          </div>
+        </div>
+        <p id="action-status" class="visually-hidden" role="status"></p>
+        <section id="warnings" class="warnings" aria-labelledby="warnings-heading" hidden>
+          <h3 id="warnings-heading">Warnings</h3>
+          <ul></ul>
+        </section>
+        <div id="empty-preview" class="empty-preview" role="status">
+          <div class="document-icon" aria-hidden="true"></div>
+          <h3>Your report will appear here</h3>
+          <p>Choose a Ships CSV to get started.</p>
+        </div>
+        <article id="preview" class="report" aria-label="Fleet report" tabindex="0" hidden></article>
+        <div id="manual-copy" class="manual-copy" hidden>
+          <label for="markdown-text">Select and copy the Markdown</label>
+          <textarea id="markdown-text" readonly rows="7"></textarea>
+        </div>
+      </section>
+    </div>
+
+  </main>
+</body>
+</html>

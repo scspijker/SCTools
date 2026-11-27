@@ -1,0 +1,2518 @@
+{
+  "catalog": {
+    "source": "https://robertsspaceindustries.com/ship-matrix/index",
+    "checked_at": "2026-11-27T15:56:39+00:00",
+    "seed": false,
+    "ships": [
+      {
+        "name": "Aurora Mk I ES",
+        "display": "RSI Aurora Mk I ES",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Multi-Role",
+        "focus": "Starter / Pathfinder"
+      },
+      {
+        "name": "Aurora Mk I LX",
+        "display": "RSI Aurora Mk I LX",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Exploration",
+        "focus": "Pathfinder"
+      },
+      {
+        "name": "Aurora Mk I MR",
+        "display": "RSI Aurora Mk I MR",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Light Fighter"
+      },
+      {
+        "name": "Aurora Mk I CL",
+        "display": "RSI Aurora Mk I CL",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Transporter",
+        "focus": "Light Freight"
+      },
+      {
+        "name": "Aurora Mk I LN",
+        "display": "RSI Aurora Mk I LN",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Light Fighter"
+      },
+      {
+        "name": "Aurora Mk I SE",
+        "display": "RSI Aurora Mk I SE",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Light Fighter"
+      },
+      {
+        "name": "300i",
+        "display": "Origin 300i",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Exploration",
+        "focus": "Luxury Touring"
+      },
+      {
+        "name": "315p",
+        "display": "Origin 315p",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Exploration",
+        "focus": "Pathfinder"
+      },
+      {
+        "name": "325a",
+        "display": "Origin 325a",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Interceptor"
+      },
+      {
+        "name": "350r",
+        "display": "Origin 350r",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Competition",
+        "focus": "Racing"
+      },
+      {
+        "name": "F7C Hornet Mk I",
+        "display": "Anvil F7C Hornet Mk I",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Medium Fighter"
+      },
+      {
+        "name": "F7C Hornet Wildfire Mk I",
+        "display": "Anvil F7C Hornet Wildfire Mk I",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Medium Fighter"
+      },
+      {
+        "name": "F7A Hornet Mk I",
+        "display": "Anvil F7A Hornet Mk I",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Medium Fighter"
+      },
+      {
+        "name": "F7C-S Hornet Ghost Mk I",
+        "display": "Anvil F7C-S Hornet Ghost Mk I",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Stealth Fighter"
+      },
+      {
+        "name": "F7C-R Hornet Tracker Mk I",
+        "display": "Anvil F7C-R Hornet Tracker Mk I",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Exploration",
+        "focus": "Pathfinder"
+      },
+      {
+        "name": "F7C-M Super Hornet Mk I",
+        "display": "Anvil F7C-M Super Hornet Mk I",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Medium Fighter"
+      },
+      {
+        "name": "F7C-M Super Hornet Heartseeker Mk I",
+        "display": "Anvil F7C-M Super Hornet Heartseeker Mk I",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Medium Fighter"
+      },
+      {
+        "name": "Constellation Mk IV Aquila",
+        "display": "RSI Constellation Mk IV Aquila",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Exploration",
+        "focus": "Expedition"
+      },
+      {
+        "name": "Constellation Mk IV Andromeda",
+        "display": "RSI Constellation Mk IV Andromeda",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Multi-Role",
+        "focus": "Medium Freight / Gun Ship"
+      },
+      {
+        "name": "Constellation Mk IV Taurus",
+        "display": "RSI Constellation Mk IV Taurus",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Transporter",
+        "focus": "Medium Freight"
+      },
+      {
+        "name": "Constellation Mk IV Phoenix",
+        "display": "RSI Constellation Mk IV Phoenix",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Exploration",
+        "focus": "Luxury Touring"
+      },
+      {
+        "name": "Freelancer",
+        "display": "MISC Freelancer",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Transporter",
+        "focus": "Light Freight"
+      },
+      {
+        "name": "Freelancer DUR",
+        "display": "MISC Freelancer DUR",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Exploration",
+        "focus": "Expedition"
+      },
+      {
+        "name": "Freelancer MAX",
+        "display": "MISC Freelancer MAX",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Transporter",
+        "focus": "Medium Freight"
+      },
+      {
+        "name": "Freelancer MIS",
+        "display": "MISC Freelancer MIS",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Gunship"
+      },
+      {
+        "name": "Cutlass Black",
+        "display": "Drake Cutlass Black",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Multi-Role",
+        "focus": "Light Freight / Medium Fighter"
+      },
+      {
+        "name": "Cutlass Red",
+        "display": "Drake Cutlass Red",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Support",
+        "focus": "Medical"
+      },
+      {
+        "name": "Cutlass Blue",
+        "display": "Drake Cutlass Blue",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Interdiction"
+      },
+      {
+        "name": "Cutlass Steel",
+        "display": "Drake Cutlass Steel",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Dropship"
+      },
+      {
+        "name": "Avenger Stalker",
+        "display": "Aegis Avenger Stalker",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Interceptor"
+      },
+      {
+        "name": "Avenger Titan Renegade",
+        "display": "Aegis Avenger Titan Renegade",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Transporter",
+        "focus": "Light Freight"
+      },
+      {
+        "name": "Avenger Warlock",
+        "display": "Aegis Avenger Warlock",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Interdiction"
+      },
+      {
+        "name": "Avenger Titan",
+        "display": "Aegis Avenger Titan",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Transporter",
+        "focus": "Light Freight"
+      },
+      {
+        "name": "Gladiator",
+        "display": "Anvil Gladiator",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Bomber"
+      },
+      {
+        "name": "M50",
+        "display": "Origin M50",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Competition",
+        "focus": "Racing"
+      },
+      {
+        "name": "Starfarer",
+        "display": "MISC Starfarer",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Support",
+        "focus": "Heavy Refueling"
+      },
+      {
+        "name": "Starfarer Gemini",
+        "display": "MISC Starfarer Gemini",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Support",
+        "focus": "Heavy Refueling"
+      },
+      {
+        "name": "Caterpillar",
+        "display": "Drake Caterpillar",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Transporter",
+        "focus": "Medium Freight"
+      },
+      {
+        "name": "Retaliator",
+        "display": "Aegis Retaliator",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Modular"
+      },
+      {
+        "name": "Scythe",
+        "display": "Vanduul Scythe",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Medium Fighter"
+      },
+      {
+        "name": "Idris-M",
+        "display": "Aegis Idris-M",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Frigate"
+      },
+      {
+        "name": "Idris-P",
+        "display": "Aegis Idris-P",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Frigate"
+      },
+      {
+        "name": "P-52 Merlin",
+        "display": "Kruger P-52 Merlin",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Snub Fighter"
+      },
+      {
+        "name": "Mustang Alpha",
+        "display": "Consolidated Outland Mustang Alpha",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Multi-Role",
+        "focus": "Starter / Light Freight"
+      },
+      {
+        "name": "Mustang Beta",
+        "display": "Consolidated Outland Mustang Beta",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Exploration",
+        "focus": "Pathfinder"
+      },
+      {
+        "name": "Mustang Gamma",
+        "display": "Consolidated Outland Mustang Gamma",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Competition",
+        "focus": "Racing"
+      },
+      {
+        "name": "Mustang Delta",
+        "display": "Consolidated Outland Mustang Delta",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Light Fighter"
+      },
+      {
+        "name": "Mustang Omega",
+        "display": "Consolidated Outland Mustang Omega",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Competition",
+        "focus": "Racing"
+      },
+      {
+        "name": "Mustang Alpha Vindicator",
+        "display": "Consolidated Outland Mustang Alpha Vindicator",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Multi-Role",
+        "focus": "Starter / Light Freight"
+      },
+      {
+        "name": "Redeemer",
+        "display": "Aegis Redeemer",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Gunship"
+      },
+      {
+        "name": "Gladius",
+        "display": "Aegis Gladius",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Light Fighter"
+      },
+      {
+        "name": "Gladius Valiant",
+        "display": "Aegis Gladius Valiant",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Light Fighter"
+      },
+      {
+        "name": "Gladius Pirate Edition",
+        "display": "Aegis Gladius Pirate Edition",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Light Fighter"
+      },
+      {
+        "name": "Khartu-al",
+        "display": "Aopoa Khartu-al",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Light Fighter"
+      },
+      {
+        "name": "Merchantman",
+        "display": "Banu Merchantman",
+        "flight_ready": false,
+        "production_status": "in-concept",
+        "type": "transport",
+        "focus": "Heavy Freight"
+      },
+      {
+        "name": "890 Jump",
+        "display": "Origin 890 Jump",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Exploration",
+        "focus": "Luxury Touring"
+      },
+      {
+        "name": "Carrack",
+        "display": "Anvil Carrack",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Exploration",
+        "focus": "Expedition"
+      },
+      {
+        "name": "Carrack w/C8X",
+        "display": "Anvil Carrack w/C8X",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "exploration",
+        "focus": "Expedition"
+      },
+      {
+        "name": "Carrack Expedition w/C8X",
+        "display": "Anvil Carrack Expedition w/C8X",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "exploration",
+        "focus": "Expedition"
+      },
+      {
+        "name": "Carrack Expedition",
+        "display": "Anvil Carrack Expedition",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Exploration",
+        "focus": "Expedition"
+      },
+      {
+        "name": "Herald",
+        "display": "Drake Herald",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Transporter",
+        "focus": "Medium Data"
+      },
+      {
+        "name": "Hull C",
+        "display": "MISC Hull C",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Transporter",
+        "focus": "Heavy Freight"
+      },
+      {
+        "name": "Hull A",
+        "display": "MISC Hull A",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Transporter",
+        "focus": "Light Freight"
+      },
+      {
+        "name": "Hull B",
+        "display": "MISC Hull B",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Transporter",
+        "focus": "Medium Freight"
+      },
+      {
+        "name": "Hull D",
+        "display": "MISC Hull D",
+        "flight_ready": false,
+        "production_status": "in-concept",
+        "type": "transport",
+        "focus": "Heavy Freight"
+      },
+      {
+        "name": "Hull E",
+        "display": "MISC Hull E",
+        "flight_ready": false,
+        "production_status": "in-concept",
+        "type": "transport",
+        "focus": "Heavy Freight"
+      },
+      {
+        "name": "Orion",
+        "display": "RSI Orion",
+        "flight_ready": false,
+        "production_status": "in-concept",
+        "type": "industrial",
+        "focus": "Heavy Mining"
+      },
+      {
+        "name": "Reclaimer",
+        "display": "Aegis Reclaimer",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Industrial",
+        "focus": "Heavy Salvage"
+      },
+      {
+        "name": "Javelin",
+        "display": "Aegis Javelin",
+        "flight_ready": false,
+        "production_status": "in-concept",
+        "type": "Destroyer",
+        "focus": "Destroyer"
+      },
+      {
+        "name": "Vanguard Warden",
+        "display": "Aegis Vanguard Warden",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Heavy Fighter"
+      },
+      {
+        "name": "Vanguard Harbinger",
+        "display": "Aegis Vanguard Harbinger",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Heavy Fighter / Bomber"
+      },
+      {
+        "name": "Vanguard Sentinel",
+        "display": "Aegis Vanguard Sentinel",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Heavy Fighter / Bomber"
+      },
+      {
+        "name": "Vanguard Hoplite",
+        "display": "Aegis Vanguard Hoplite",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Dropship"
+      },
+      {
+        "name": "Reliant Kore",
+        "display": "MISC Reliant Kore",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Transporter",
+        "focus": "Starter / Light Freight"
+      },
+      {
+        "name": "Reliant Mako",
+        "display": "MISC Reliant Mako",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Support",
+        "focus": "Reporting"
+      },
+      {
+        "name": "Reliant Sen",
+        "display": "MISC Reliant Sen",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Industrial",
+        "focus": "Light Science"
+      },
+      {
+        "name": "Reliant Tana",
+        "display": "MISC Reliant Tana",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Light Fighter"
+      },
+      {
+        "name": "Genesis",
+        "display": "Crusader Genesis",
+        "flight_ready": false,
+        "production_status": "in-concept",
+        "type": "transport",
+        "focus": "Passenger"
+      },
+      {
+        "name": "Glaive",
+        "display": "Esperia Glaive",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Medium Fighter"
+      },
+      {
+        "name": "Endeavor",
+        "display": "MISC Endeavor",
+        "flight_ready": false,
+        "production_status": "in-concept",
+        "type": "industrial",
+        "focus": "Heavy Science"
+      },
+      {
+        "name": "Sabre",
+        "display": "Aegis Sabre",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Stealth Fighter"
+      },
+      {
+        "name": "Sabre Comet",
+        "display": "Aegis Sabre Comet",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Stealth Fighter"
+      },
+      {
+        "name": "Sabre Raven",
+        "display": "Aegis Sabre Raven",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Interdiction"
+      },
+      {
+        "name": "Sabre Firebird",
+        "display": "Aegis Sabre Firebird",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Stealth Fighter"
+      },
+      {
+        "name": "Sabre Peregrine",
+        "display": "Aegis Sabre Peregrine",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Competition",
+        "focus": "Racing"
+      },
+      {
+        "name": "Sabre Raven EX",
+        "display": "Aegis Sabre Raven EX",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Medium Fighter"
+      },
+      {
+        "name": "Crucible",
+        "display": "Anvil Crucible",
+        "flight_ready": false,
+        "production_status": "in-concept",
+        "type": "support",
+        "focus": "Heavy Repair"
+      },
+      {
+        "name": "P-72 Archimedes",
+        "display": "Kruger P-72 Archimedes",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Competition",
+        "focus": "Racing"
+      },
+      {
+        "name": "P-72 Archimedes Emerald",
+        "display": "Kruger P-72 Archimedes Emerald",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Competition",
+        "focus": "Racing"
+      },
+      {
+        "name": "Blade",
+        "display": "Esperia Blade",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Light Fighter"
+      },
+      {
+        "name": "Prospector",
+        "display": "MISC Prospector",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Industrial",
+        "focus": "Light Mining"
+      },
+      {
+        "name": "Buccaneer",
+        "display": "Drake Buccaneer",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Light Fighter"
+      },
+      {
+        "name": "Dragonfly Yellowjacket",
+        "display": "Drake Dragonfly Yellowjacket",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Competition",
+        "focus": "Racing"
+      },
+      {
+        "name": "Dragonfly Black",
+        "display": "Drake Dragonfly Black",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Competition",
+        "focus": "Racing"
+      },
+      {
+        "name": "MPUV Personnel",
+        "display": "Argo MPUV Personnel",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Transporter",
+        "focus": "Passenger"
+      },
+      {
+        "name": "MPUV Cargo",
+        "display": "Argo MPUV Cargo",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Transporter",
+        "focus": "Light Freight"
+      },
+      {
+        "name": "MPUV Tractor",
+        "display": "Argo MPUV Tractor",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Transporter",
+        "focus": "Light Freight"
+      },
+      {
+        "name": "Terrapin",
+        "display": "Anvil Terrapin",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Support",
+        "focus": "Pathfinder"
+      },
+      {
+        "name": "Terrapin Medic",
+        "display": "Anvil Terrapin Medic",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Support",
+        "focus": "Medical"
+      },
+      {
+        "name": "Polaris",
+        "display": "RSI Polaris",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Corvette"
+      },
+      {
+        "name": "Prowler",
+        "display": "Esperia Prowler",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Dropship"
+      },
+      {
+        "name": "Prowler Utility",
+        "display": "Esperia Prowler Utility",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Transporter",
+        "focus": "Light Freight"
+      },
+      {
+        "name": "85X",
+        "display": "Origin 85X",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Exploration",
+        "focus": "Touring"
+      },
+      {
+        "name": "Razor",
+        "display": "Mirai Razor",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Competition",
+        "focus": "Racing"
+      },
+      {
+        "name": "Razor EX",
+        "display": "Mirai Razor EX",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Stealth Fighter"
+      },
+      {
+        "name": "Razor LX",
+        "display": "Mirai Razor LX",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Competition",
+        "focus": "Racing"
+      },
+      {
+        "name": "Hurricane",
+        "display": "Anvil Hurricane",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Heavy Fighter"
+      },
+      {
+        "name": "Defender",
+        "display": "Banu Defender",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Light Fighter"
+      },
+      {
+        "name": "Eclipse",
+        "display": "Aegis Eclipse",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Stealth Bomber"
+      },
+      {
+        "name": "Nox",
+        "display": "Aopoa Nox",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Competition",
+        "focus": "Racing"
+      },
+      {
+        "name": "Nox Kue",
+        "display": "Aopoa Nox Kue",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Competition",
+        "focus": "Racing"
+      },
+      {
+        "name": "Cyclone",
+        "display": "Tumbril Cyclone",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Passenger"
+      },
+      {
+        "name": "Cyclone TR",
+        "display": "Tumbril Cyclone TR",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Anti-Vehicle"
+      },
+      {
+        "name": "Cyclone RC",
+        "display": "Tumbril Cyclone RC",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Competition",
+        "focus": "Racing"
+      },
+      {
+        "name": "Cyclone RN",
+        "display": "Tumbril Cyclone RN",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Exploration",
+        "focus": "Pathfinder"
+      },
+      {
+        "name": "Cyclone AA",
+        "display": "Tumbril Cyclone AA",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Anti-Air"
+      },
+      {
+        "name": "Cyclone MT",
+        "display": "Tumbril Cyclone MT",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Anti-Air"
+      },
+      {
+        "name": "Ursa",
+        "display": "RSI Ursa",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Exploration",
+        "focus": "Pathfinder"
+      },
+      {
+        "name": "Ursa Fortuna",
+        "display": "RSI Ursa Fortuna",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Exploration",
+        "focus": "Pathfinder"
+      },
+      {
+        "name": "Lynx",
+        "display": "RSI Lynx",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Transporter",
+        "focus": "Luxury Touring"
+      },
+      {
+        "name": "Ursa Medivac",
+        "display": "RSI Ursa Medivac",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Support",
+        "focus": "Medical"
+      },
+      {
+        "name": "600i Touring",
+        "display": "Origin 600i Touring",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Exploration",
+        "focus": "Luxury Touring"
+      },
+      {
+        "name": "600i Explorer",
+        "display": "Origin 600i Explorer",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Exploration",
+        "focus": "Expedition"
+      },
+      {
+        "name": "X1",
+        "display": "Origin X1",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Exploration",
+        "focus": "Passenger"
+      },
+      {
+        "name": "X1 Velocity",
+        "display": "Origin X1 Velocity",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Competition",
+        "focus": "Racing"
+      },
+      {
+        "name": "X1 Force",
+        "display": "Origin X1 Force",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Passenger"
+      },
+      {
+        "name": "Pioneer",
+        "display": "Consolidated Outland Pioneer",
+        "flight_ready": false,
+        "production_status": "in-concept",
+        "type": "multi",
+        "focus": "Heavy Construction"
+      },
+      {
+        "name": "Hawk",
+        "display": "Anvil Hawk",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Light Fighter"
+      },
+      {
+        "name": "Hammerhead",
+        "display": "Aegis Hammerhead",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Heavy Gunship"
+      },
+      {
+        "name": "Nova",
+        "display": "Tumbril Nova",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Heavy Tank"
+      },
+      {
+        "name": "Vulcan",
+        "display": "Aegis Vulcan",
+        "flight_ready": false,
+        "production_status": "in-concept",
+        "type": "multi",
+        "focus": "Medium Repair / Medium Refuel"
+      },
+      {
+        "name": "100i",
+        "display": "Origin 100i",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Exploration",
+        "focus": "Starter / Pathfinder"
+      },
+      {
+        "name": "125a",
+        "display": "Origin 125a",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Light Fighter"
+      },
+      {
+        "name": "135c",
+        "display": "Origin 135c",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Transporter",
+        "focus": "Light Freight"
+      },
+      {
+        "name": "C2 Hercules",
+        "display": "Crusader C2 Hercules",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Transporter",
+        "focus": "Medium Freight"
+      },
+      {
+        "name": "M2 Hercules",
+        "display": "Crusader M2 Hercules",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Transporter",
+        "focus": "Medium Freight"
+      },
+      {
+        "name": "A2 Hercules",
+        "display": "Crusader A2 Hercules",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Heavy Bomber"
+      },
+      {
+        "name": "Vulture",
+        "display": "Drake Vulture",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Industrial",
+        "focus": "Light Salvage"
+      },
+      {
+        "name": "Apollo Triage",
+        "display": "RSI Apollo Triage",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Support",
+        "focus": "Medical"
+      },
+      {
+        "name": "Apollo Medivac",
+        "display": "RSI Apollo Medivac",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Support",
+        "focus": "Medical"
+      },
+      {
+        "name": "Mercury",
+        "display": "Crusader Mercury",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Transporter",
+        "focus": "Medium Freight"
+      },
+      {
+        "name": "Valkyrie",
+        "display": "Anvil Valkyrie",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Dropship"
+      },
+      {
+        "name": "Valkyrie Liberator Edition",
+        "display": "Anvil Valkyrie Liberator Edition",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Dropship"
+      },
+      {
+        "name": "Kraken",
+        "display": "Drake Kraken",
+        "flight_ready": false,
+        "production_status": "in-concept",
+        "type": "industrial",
+        "focus": "Multi-Role / Light Carrier"
+      },
+      {
+        "name": "Kraken Privateer",
+        "display": "Drake Kraken Privateer",
+        "flight_ready": false,
+        "production_status": "in-concept",
+        "type": "industrial",
+        "focus": "Multi-Role / Light Carrier"
+      },
+      {
+        "name": "Arrow",
+        "display": "Anvil Arrow",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Light Fighter"
+      },
+      {
+        "name": "San'tok.yāi",
+        "display": "Aopoa San'tok.yāi",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Medium Fighter"
+      },
+      {
+        "name": "SRV",
+        "display": "Argo SRV",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Support",
+        "focus": "Recovery"
+      },
+      {
+        "name": "Corsair",
+        "display": "Drake Corsair",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Exploration",
+        "focus": "Expedition"
+      },
+      {
+        "name": "Ranger RC",
+        "display": "Tumbril Ranger RC",
+        "flight_ready": false,
+        "production_status": "in-concept",
+        "type": "ground",
+        "focus": "Racing"
+      },
+      {
+        "name": "Ranger TR",
+        "display": "Tumbril Ranger TR",
+        "flight_ready": false,
+        "production_status": "in-concept",
+        "type": "ground",
+        "focus": "Combat"
+      },
+      {
+        "name": "Ranger CV",
+        "display": "Tumbril Ranger CV",
+        "flight_ready": false,
+        "production_status": "in-concept",
+        "type": "ground",
+        "focus": "Touring"
+      },
+      {
+        "name": "Ballista",
+        "display": "Anvil Ballista",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Anti-Air"
+      },
+      {
+        "name": "Anvil Ballista Snowblind",
+        "display": "Anvil Ballista Snowblind",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "combat",
+        "focus": "Military"
+      },
+      {
+        "name": "Anvil Ballista Dunestalker",
+        "display": "Anvil Ballista Dunestalker",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "combat",
+        "focus": "Military"
+      },
+      {
+        "name": "Nautilus",
+        "display": "Aegis Nautilus",
+        "flight_ready": false,
+        "production_status": "in-concept",
+        "type": "combat",
+        "focus": "Minelayer"
+      },
+      {
+        "name": "Nautilus Solstice Edition",
+        "display": "Aegis Nautilus Solstice Edition",
+        "flight_ready": false,
+        "production_status": "in-concept",
+        "type": "combat",
+        "focus": "Minelayer"
+      },
+      {
+        "name": "Mantis",
+        "display": "RSI Mantis",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Interdiction"
+      },
+      {
+        "name": "C8 Pisces",
+        "display": "Anvil C8 Pisces",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Exploration",
+        "focus": "Pathfinder"
+      },
+      {
+        "name": "C8X Pisces Expedition",
+        "display": "Anvil C8X Pisces Expedition",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Exploration",
+        "focus": "Pathfinder"
+      },
+      {
+        "name": "C8R Pisces",
+        "display": "Anvil C8R Pisces",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Support",
+        "focus": "Medical"
+      },
+      {
+        "name": "Ares Inferno",
+        "display": "Crusader Ares Inferno",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Heavy Fighter"
+      },
+      {
+        "name": "Ares Ion",
+        "display": "Crusader Ares Ion",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Heavy Fighter"
+      },
+      {
+        "name": "MOLE",
+        "display": "Argo MOLE",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Industrial",
+        "focus": "Medium Mining"
+      },
+      {
+        "name": "Argo Mole Carbon Edition",
+        "display": "Argo Mole Carbon Edition",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Industrial",
+        "focus": "Medium Mining"
+      },
+      {
+        "name": "Argo Mole Talus Edition",
+        "display": "Argo Mole Talus Edition",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Industrial",
+        "focus": "Medium Mining"
+      },
+      {
+        "name": "G12",
+        "display": "Origin G12",
+        "flight_ready": false,
+        "production_status": "in-concept",
+        "type": "ground",
+        "focus": "Touring"
+      },
+      {
+        "name": "G12r",
+        "display": "Origin G12r",
+        "flight_ready": false,
+        "production_status": "in-concept",
+        "type": "competition",
+        "focus": "Racing"
+      },
+      {
+        "name": "G12a",
+        "display": "Origin G12a",
+        "flight_ready": false,
+        "production_status": "in-concept",
+        "type": "ground",
+        "focus": "Military"
+      },
+      {
+        "name": "Talon",
+        "display": "Esperia Talon",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Light Fighter"
+      },
+      {
+        "name": "Talon Shrike",
+        "display": "Esperia Talon Shrike",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Light Fighter"
+      },
+      {
+        "name": "ROC-DS",
+        "display": "Greycat Industrial ROC-DS",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Industrial",
+        "focus": "Light Mining"
+      },
+      {
+        "name": "ROC",
+        "display": "Greycat Industrial ROC",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Industrial",
+        "focus": "Light Mining"
+      },
+      {
+        "name": "PTV",
+        "display": "Greycat Industrial PTV",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Transporter",
+        "focus": "Passenger"
+      },
+      {
+        "name": "Nomad",
+        "display": "Consolidated Outland Nomad",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Transporter",
+        "focus": "Starter / Light Freight"
+      },
+      {
+        "name": "Perseus",
+        "display": "RSI Perseus",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Heavy Gunship"
+      },
+      {
+        "name": "Scorpius",
+        "display": "RSI Scorpius",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Heavy Fighter"
+      },
+      {
+        "name": "Scorpius Antares",
+        "display": "RSI Scorpius Antares",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Heavy Fighter"
+      },
+      {
+        "name": "Railen",
+        "display": "Gatac Railen",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Transporter",
+        "focus": "Medium Freight"
+      },
+      {
+        "name": "400i",
+        "display": "Origin 400i",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Exploration",
+        "focus": "Expedition"
+      },
+      {
+        "name": "Liberator",
+        "display": "Anvil Liberator",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Transporter",
+        "focus": "Light Carrier"
+      },
+      {
+        "name": "Odyssey",
+        "display": "MISC Odyssey",
+        "flight_ready": false,
+        "production_status": "in-concept",
+        "type": "exploration",
+        "focus": "Expedition"
+      },
+      {
+        "name": "RAFT",
+        "display": "Argo RAFT",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Transporter",
+        "focus": "Medium Freight"
+      },
+      {
+        "name": "Spartan",
+        "display": "Anvil Spartan",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Passenger"
+      },
+      {
+        "name": "HoverQuad",
+        "display": "Consolidated Outland HoverQuad",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Exploration",
+        "focus": "Passenger"
+      },
+      {
+        "name": "Expanse",
+        "display": "MISC Expanse",
+        "flight_ready": false,
+        "production_status": "in-concept",
+        "type": "industrial",
+        "focus": "Refinery"
+      },
+      {
+        "name": "Legionnaire",
+        "display": "Anvil Legionnaire",
+        "flight_ready": false,
+        "production_status": "in-concept",
+        "type": "combat",
+        "focus": "Boarding"
+      },
+      {
+        "name": "Mule",
+        "display": "Drake Mule",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Transporter",
+        "focus": "Light Freight"
+      },
+      {
+        "name": "Centurion",
+        "display": "Anvil Centurion",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Anti-Air"
+      },
+      {
+        "name": "C1 Spirit",
+        "display": "Crusader C1 Spirit",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Transporter",
+        "focus": "Light Freight"
+      },
+      {
+        "name": "A1 Spirit",
+        "display": "Crusader A1 Spirit",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Bomber"
+      },
+      {
+        "name": "E1 Spirit",
+        "display": "Crusader E1 Spirit",
+        "flight_ready": false,
+        "production_status": "in-concept",
+        "type": "Transporter",
+        "focus": "Passenger"
+      },
+      {
+        "name": "STV",
+        "display": "Greycat Industrial STV",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Transporter",
+        "focus": "Passenger"
+      },
+      {
+        "name": "Cutter",
+        "display": "Drake Cutter",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Exploration",
+        "focus": "Starter / Pathfinder"
+      },
+      {
+        "name": "Cutter Scout",
+        "display": "Drake Cutter Scout",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Exploration",
+        "focus": "Pathfinder"
+      },
+      {
+        "name": "Cutter Rambler",
+        "display": "Drake Cutter Rambler",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Exploration",
+        "focus": "Expedition"
+      },
+      {
+        "name": "Galaxy",
+        "display": "RSI Galaxy",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Multi-Role",
+        "focus": "Modular"
+      },
+      {
+        "name": "Fury",
+        "display": "Mirai Fury",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "combat",
+        "focus": "Snub Fighter"
+      },
+      {
+        "name": "Fury MX",
+        "display": "Mirai Fury MX",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "combat",
+        "focus": "Snub Fighter"
+      },
+      {
+        "name": "Fury LX",
+        "display": "Mirai Fury LX",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "competition",
+        "focus": "Racing"
+      },
+      {
+        "name": "Storm",
+        "display": "Tumbril Storm",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Light Tank"
+      },
+      {
+        "name": "Storm AA",
+        "display": "Tumbril Storm AA",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Light Tank"
+      },
+      {
+        "name": "Zeus Mk II ES",
+        "display": "RSI Zeus Mk II ES",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Exploration",
+        "focus": "Expedition"
+      },
+      {
+        "name": "Zeus Mk II MR",
+        "display": "RSI Zeus Mk II MR",
+        "flight_ready": false,
+        "production_status": "in-concept",
+        "type": "combat",
+        "focus": "Interdiction"
+      },
+      {
+        "name": "Zeus Mk II CL",
+        "display": "RSI Zeus Mk II CL",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Transporter",
+        "focus": "Medium Freight"
+      },
+      {
+        "name": "Arrastra",
+        "display": "RSI Arrastra",
+        "flight_ready": false,
+        "production_status": "in-concept",
+        "type": "industrial",
+        "focus": "Mining / Refining"
+      },
+      {
+        "name": "F8C Lightning",
+        "display": "Anvil F8C Lightning",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Heavy Fighter"
+      },
+      {
+        "name": "F8C Lightning Executive Edition",
+        "display": "Anvil F8C Lightning Executive Edition",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Heavy Fighter"
+      },
+      {
+        "name": "Syulen",
+        "display": "Gatac Syulen",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Multi-Role",
+        "focus": "Starter / Pathfinder"
+      },
+      {
+        "name": "F7A Hornet Mk II",
+        "display": "Anvil F7A Hornet Mk II",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Medium Fighter"
+      },
+      {
+        "name": "F7C Hornet Mk II",
+        "display": "Anvil F7C Hornet Mk II",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Medium Fighter"
+      },
+      {
+        "name": "F7C-R Hornet Tracker Mk II",
+        "display": "Anvil F7C-R Hornet Tracker Mk II",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Pathfinder"
+      },
+      {
+        "name": "F7C-S Hornet Ghost Mk II",
+        "display": "Anvil F7C-S Hornet Ghost Mk II",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Stealth Fighter"
+      },
+      {
+        "name": "F7C-M Super Hornet Mk II",
+        "display": "Anvil F7C-M Super Hornet Mk II",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Medium Fighter"
+      },
+      {
+        "name": "Pulse",
+        "display": "Mirai Pulse",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Pathfinder"
+      },
+      {
+        "name": "Pulse LX",
+        "display": "Mirai Pulse LX",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Racing"
+      },
+      {
+        "name": "Ironclad",
+        "display": "Drake Ironclad",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Transporter",
+        "focus": "Heavy Freight"
+      },
+      {
+        "name": "Ironclad Assault",
+        "display": "Drake Ironclad Assault",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Heavy Dropship"
+      },
+      {
+        "name": "ATLS",
+        "display": "Argo ATLS",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Ground",
+        "focus": "Cargo"
+      },
+      {
+        "name": "ATLS GEO",
+        "display": "Argo ATLS GEO",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Ground",
+        "focus": "Mining"
+      },
+      {
+        "name": "ATLS IKTI Akuma",
+        "display": "Argo ATLS IKTI Akuma",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Ground",
+        "focus": "Combat"
+      },
+      {
+        "name": "Starlancer MAX",
+        "display": "MISC Starlancer MAX",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "transport",
+        "focus": "Medium Freight"
+      },
+      {
+        "name": "Starlancer TAC",
+        "display": "MISC Starlancer TAC",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Gunship"
+      },
+      {
+        "name": "Intrepid",
+        "display": "Crusader Intrepid",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Starter",
+        "focus": "Starter / Light Freight"
+      },
+      {
+        "name": "CSV-SM",
+        "display": "Argo CSV-SM",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Transporter",
+        "focus": "Light Freight"
+      },
+      {
+        "name": "Paladin",
+        "display": "Anvil Paladin",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "combat",
+        "focus": "Gunship"
+      },
+      {
+        "name": "Guardian",
+        "display": "Mirai Guardian",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Heavy Fighter"
+      },
+      {
+        "name": "Guardian QI",
+        "display": "Mirai Guardian QI",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Interdiction"
+      },
+      {
+        "name": "Guardian MX",
+        "display": "Mirai Guardian MX",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Heavy Fighter"
+      },
+      {
+        "name": "Fortune",
+        "display": "MISC Fortune",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Industrial",
+        "focus": "Light Salvage"
+      },
+      {
+        "name": "Golem",
+        "display": "Drake Golem",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Industrial",
+        "focus": "Starter / Light Mining"
+      },
+      {
+        "name": "Golem OX",
+        "display": "Drake Golem OX",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Industrial",
+        "focus": "Light Freight"
+      },
+      {
+        "name": "MTC",
+        "display": "Greycat Industrial MTC",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Exploration",
+        "focus": "Pathfinder"
+      },
+      {
+        "name": "Asgard",
+        "display": "Anvil Asgard",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Dropship"
+      },
+      {
+        "name": "Meteor",
+        "display": "RSI Meteor",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Medium Fighter"
+      },
+      {
+        "name": "L-21 Wolf",
+        "display": "Kruger L-21 Wolf",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Light Fighter"
+      },
+      {
+        "name": "L-22 Alpha Wolf",
+        "display": "Kruger L-22 Alpha Wolf",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Light Fighter"
+      },
+      {
+        "name": "Stinger",
+        "display": "Esperia Stinger",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Heavy Fighter"
+      },
+      {
+        "name": "Shiv",
+        "display": "Grey's Market Shiv",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Heavy Fighter"
+      },
+      {
+        "name": "MDC",
+        "display": "Greycat Industrial MDC",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "ground",
+        "focus": "Anti-Air"
+      },
+      {
+        "name": "Salvation",
+        "display": "RSI Salvation",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Industrial",
+        "focus": "Starter / Light Salvage"
+      },
+      {
+        "name": "Clipper",
+        "display": "Drake Clipper",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Exploration",
+        "focus": "Generalist"
+      },
+      {
+        "name": "Hermes",
+        "display": "RSI Hermes",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Transporter",
+        "focus": "Medium Freight"
+      },
+      {
+        "name": "MOTH",
+        "display": "Argo MOTH",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Industrial",
+        "focus": "Medium Salvage"
+      },
+      {
+        "name": "Aurora Mk II",
+        "display": "RSI Aurora Mk II",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Multi-Role",
+        "focus": "Starter / Light Fighter"
+      },
+      {
+        "name": "UTV",
+        "display": "Greycat Industrial UTV",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Transporter",
+        "focus": "Passenger"
+      },
+      {
+        "name": "M80",
+        "display": "Origin M80",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Heavy Fighter"
+      },
+      {
+        "name": "Tiburon",
+        "display": "Aegis Tiburon",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Heavy Gunship"
+      },
+      {
+        "name": "Odin",
+        "display": "Anvil Odin",
+        "flight_ready": false,
+        "production_status": "in-concept",
+        "type": "combat",
+        "focus": "Battlecruiser"
+      },
+      {
+        "name": "Pitbull",
+        "display": "Drake Pitbull",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Snub Fighter"
+      },
+      {
+        "name": "Starlite",
+        "display": "MISC Starlite",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Support",
+        "focus": "Light Refueling"
+      },
+      {
+        "name": "Tyilui",
+        "display": "Gatac Tyilui",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Transporter",
+        "focus": "Snub Carrier"
+      },
+      {
+        "name": "Basher",
+        "display": "Grey's Market Basher",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Light Fighter"
+      },
+      {
+        "name": "S-65 Stingray",
+        "display": "Kruger S-65 Stingray",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Medium Fighter"
+      },
+      {
+        "name": "Constellation Mk V Centaurus",
+        "display": "RSI Constellation Mk V Centaurus",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Multi-Role",
+        "focus": "Medium Freight / Gun Ship"
+      },
+      {
+        "name": "Skylark",
+        "display": "RSI Skylark",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Snub Fighter"
+      },
+      {
+        "name": "Marauder",
+        "display": "Drake Marauder",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Medium Fighter"
+      },
+      {
+        "name": "Hyūn",
+        "display": "Gatac Hyūn",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Industrial",
+        "focus": "Generalist"
+      }
+    ]
+  },
+  "loaner_matrix": {
+    "source": "https://support.robertsspaceindustries.com/hc/en-us/articles/360003093114-Loaner-Ship-Matrix",
+    "checked_at": "2026-11-27T15:56:39+00:00",
+    "updated_at": "2026-11-12T17:18:59Z",
+    "partial": false,
+    "rows": [
+      {
+        "ship": "600i Explorer and Executive",
+        "loaners": [
+          "Cyclone"
+        ]
+      },
+      {
+        "ship": "890 Jump",
+        "loaners": [
+          "85x"
+        ]
+      },
+      {
+        "ship": "Arrastra",
+        "loaners": [
+          "Mole",
+          "Arrow"
+        ]
+      },
+      {
+        "ship": "Carrack / Carrack Expedition",
+        "loaners": [
+          "C8 Pisces",
+          "URSA Rover"
+        ]
+      },
+      {
+        "ship": "Carrack w/ C8X / Carrack Expedition w/C8X",
+        "loaners": [
+          "C8X Pisces Expedition",
+          "URSA Rover"
+        ]
+      },
+      {
+        "ship": "Centurion",
+        "loaners": [
+          "Mustang Alpha"
+        ]
+      },
+      {
+        "ship": "Constellation Andromeda",
+        "loaners": [
+          "P-52 Merlin"
+        ]
+      },
+      {
+        "ship": "Constellation Aquila",
+        "loaners": [
+          "P-52 Merlin",
+          "URSA Rover"
+        ]
+      },
+      {
+        "ship": "Constellation Phoenix",
+        "loaners": [
+          "P-72 Archimedes",
+          "Lynx Rover"
+        ]
+      },
+      {
+        "ship": "Constellation Phoenix Emerald",
+        "loaners": [
+          "P-72 Archimedes",
+          "Lynx Rover"
+        ]
+      },
+      {
+        "ship": "Crucible",
+        "loaners": [
+          "Constellation Andromeda"
+        ]
+      },
+      {
+        "ship": "CSV-SM",
+        "loaners": [
+          "Mustang Alpha"
+        ]
+      },
+      {
+        "ship": "Cyclone Variants",
+        "loaners": [
+          "Mustang Alpha"
+        ]
+      },
+      {
+        "ship": "Dragonfly",
+        "loaners": [
+          "Mustang Alpha"
+        ]
+      },
+      {
+        "ship": "E1 Spirit",
+        "loaners": [
+          "A1 Spirit"
+        ]
+      },
+      {
+        "ship": "Endeavor",
+        "loaners": [
+          "Starfarer",
+          "Cutlass Red"
+        ]
+      },
+      {
+        "ship": "Expanse",
+        "loaners": [
+          "Prospector",
+          "Reliant Kore"
+        ]
+      },
+      {
+        "ship": "Fury Variants",
+        "loaners": [
+          "Mustang Alpha"
+        ]
+      },
+      {
+        "ship": "G12 Variants",
+        "loaners": [
+          "Lynx"
+        ]
+      },
+      {
+        "ship": "Genesis Starliner",
+        "loaners": [
+          "Hercules C2"
+        ]
+      },
+      {
+        "ship": "Hull D, E",
+        "loaners": [
+          "Hull C",
+          "Hercules C2"
+        ]
+      },
+      {
+        "ship": "Idris-M & P",
+        "loaners": [
+          "F7C-M Super Hornet",
+          "MPUV Passenger"
+        ]
+      },
+      {
+        "ship": "Javelin",
+        "loaners": [
+          "Idris-P",
+          "MPUV Cargo"
+        ]
+      },
+      {
+        "ship": "Kraken",
+        "loaners": [
+          "Polaris",
+          "Ironclad Assault",
+          "Buccaneer"
+        ]
+      },
+      {
+        "ship": "Kraken Privateer",
+        "loaners": [
+          "Polaris",
+          "Ironclad",
+          "Buccaneer"
+        ]
+      },
+      {
+        "ship": "Legionnaire",
+        "loaners": [
+          "Vanguard Hoplite"
+        ]
+      },
+      {
+        "ship": "Lynx",
+        "loaners": [
+          "Mustang Alpha"
+        ]
+      },
+      {
+        "ship": "Mantis",
+        "loaners": [
+          "Guardian QI"
+        ]
+      },
+      {
+        "ship": "Merchantman",
+        "loaners": [
+          "Hull C",
+          "Defender",
+          "Hercules C2"
+        ]
+      },
+      {
+        "ship": "MPUV-Tractor",
+        "loaners": [
+          "Mustang Alpha"
+        ]
+      },
+      {
+        "ship": "MXC",
+        "loaners": [
+          "Mustang Alpha"
+        ]
+      },
+      {
+        "ship": "Mule",
+        "loaners": [
+          "Mustang Alpha"
+        ]
+      },
+      {
+        "ship": "Nautilus",
+        "loaners": [
+          "Polaris",
+          "Avenger Titan"
+        ]
+      },
+      {
+        "ship": "Nova",
+        "loaners": [
+          "Mustang Alpha"
+        ]
+      },
+      {
+        "ship": "Nox",
+        "loaners": [
+          "Mustang Alpha"
+        ]
+      },
+      {
+        "ship": "Odin",
+        "loaners": [
+          "Idris-P"
+        ]
+      },
+      {
+        "ship": "Odyssey",
+        "loaners": [
+          "Carrack",
+          "Reliant Kore"
+        ]
+      },
+      {
+        "ship": "Orion",
+        "loaners": [
+          "Mole"
+        ]
+      },
+      {
+        "ship": "Pioneer",
+        "loaners": [
+          "Caterpillar",
+          "Nomad"
+        ]
+      },
+      {
+        "ship": "Pitbull",
+        "loaners": [
+          "Mustang Alpha"
+        ]
+      },
+      {
+        "ship": "Pulse (+ LX)",
+        "loaners": [
+          "Mustang Alpha"
+        ]
+      },
+      {
+        "ship": "Ranger CV",
+        "loaners": [
+          "Cyclone"
+        ]
+      },
+      {
+        "ship": "Ranger RC",
+        "loaners": [
+          "Cyclone RC"
+        ]
+      },
+      {
+        "ship": "Ranger TR",
+        "loaners": [
+          "Cyclone TR"
+        ]
+      },
+      {
+        "ship": "SRV",
+        "loaners": [
+          "Mustang Alpha"
+        ]
+      },
+      {
+        "ship": "S-65 Stingray",
+        "loaners": [
+          "Starfarer"
+        ]
+      },
+      {
+        "ship": "Storm Variants",
+        "loaners": [
+          "Mustang Alpha"
+        ]
+      },
+      {
+        "ship": "STV",
+        "loaners": [
+          "Mustang Alpha"
+        ]
+      },
+      {
+        "ship": "UTV",
+        "loaners": [
+          "Mustang Alpha"
+        ]
+      },
+      {
+        "ship": "Vulcan",
+        "loaners": [
+          "Starfarer"
+        ]
+      },
+      {
+        "ship": "X1 (+ Velocity, Force)",
+        "loaners": [
+          "Mustang Alpha"
+        ]
+      },
+      {
+        "ship": "Zeus Mk II MR",
+        "loaners": [
+          "Zeus Mk II ES"
+        ]
+      }
+    ]
+  },
+  "included_vessels": {
+    "source": "https://support.robertsspaceindustries.com/hc/en-us/articles/4408770370455-Included-Vessels-Snub-Fighters-and-Rovers",
+    "checked_at": "2026-11-27T15:56:39+00:00",
+    "updated_at": "2026-10-20T19:13:17Z",
+    "partial": false,
+    "rows": [
+      {
+        "ship": "600i Executive Edition",
+        "vessels": [
+          "G12"
+        ]
+      },
+      {
+        "ship": "600i Explorer",
+        "vessels": [
+          "G12"
+        ]
+      },
+      {
+        "ship": "890 Jump",
+        "vessels": [
+          "85X"
+        ]
+      },
+      {
+        "ship": "Carrack",
+        "vessels": [
+          "C8 Pisces",
+          "URSA Rover"
+        ]
+      },
+      {
+        "ship": "Carrack Expedition",
+        "vessels": [
+          "C8 Pisces",
+          "URSA Rover"
+        ]
+      },
+      {
+        "ship": "Carrack w/ C8X",
+        "vessels": [
+          "C8X Pisces Expedition",
+          "URSA Rover"
+        ]
+      },
+      {
+        "ship": "Carrack Expedition w/ C8X",
+        "vessels": [
+          "C8X Pisces Expedition",
+          "URSA Rover"
+        ]
+      },
+      {
+        "ship": "Constellation Andromeda",
+        "vessels": [
+          "P-52 Merlin"
+        ]
+      },
+      {
+        "ship": "Constellation Aquila",
+        "vessels": [
+          "P-52 Merlin",
+          "URSA Rover"
+        ]
+      },
+      {
+        "ship": "Constellation Mk V Centaurus",
+        "vessels": [
+          "Skylark"
+        ]
+      },
+      {
+        "ship": "Constellation Phoenix",
+        "vessels": [
+          "P-72 Archimedes",
+          "Lynx Rover"
+        ]
+      },
+      {
+        "ship": "Constellation Phoenix Emerald",
+        "vessels": [
+          "P-72 Archimedes",
+          "Lynx Rover"
+        ]
+      },
+      {
+        "ship": "Idris-M Frigate",
+        "vessels": [
+          "MPUV-Personnel"
+        ]
+      },
+      {
+        "ship": "Idris-P Frigate",
+        "vessels": [
+          "MPUV-Personnel"
+        ]
+      },
+      {
+        "ship": "Javelin",
+        "vessels": [
+          "MPUV-Cargo"
+        ]
+      }
+    ]
+  }
+}

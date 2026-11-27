@@ -1,0 +1,84 @@
+{
+  "snapshot": "report-cache.json",
+  "cases": [
+    {
+      "name": "all exports with a Markdown header",
+      "inputs": {
+        "ships": {"file": "ships.csv"},
+        "fleet": {"file": "fleet.json"},
+        "chains": {"file": "chains.json"},
+        "header": {"file": "header.md"}
+      },
+      "report": "expected_fleet.md"
+    },
+    {
+      "name": "ships only with no header",
+      "inputs": {
+        "ships": {"file": "ships.csv"}
+      },
+      "report": "browser-baseline/expected-ships-only.md"
+    },
+    {
+      "name": "selected account filters pledges and saved chains",
+      "inputs": {
+        "ships": {"file": "browser-baseline/multi-account-ships.csv"},
+        "fleet": {"text": "[{\"name\": \"Eclipse\"}]"},
+        "chains": {"file": "browser-baseline/multi-account-chains.json"}
+      },
+      "account": "Account A",
+      "report": "browser-baseline/expected-account-a.md"
+    },
+    {
+      "name": "switching accounts with saved chains and no Fleetview",
+      "inputs": {
+        "ships": {"file": "browser-baseline/multi-account-ships.csv"},
+        "chains": {"file": "browser-baseline/multi-account-chains.json"}
+      },
+      "account": "Account B",
+      "report": "browser-baseline/expected-account-b.md"
+    },
+    {
+      "name": "multiple accounts require a selection",
+      "inputs": {
+        "ships": {"file": "browser-baseline/multi-account-ships.csv"}
+      },
+      "error": {"input": "ships", "contains": "Multiple accounts found"}
+    },
+    {
+      "name": "ships export is required",
+      "inputs": {},
+      "error": {"input": "ships", "contains": "No ships*.csv export found"}
+    },
+    {
+      "name": "ships CSV requires name and place columns",
+      "inputs": {
+        "ships": {"text": "name,account\nEclipse,Example\n"}
+      },
+      "error": {"input": "ships", "contains": "Ship CSV needs name and place columns"}
+    },
+    {
+      "name": "malformed Fleetview JSON",
+      "inputs": {
+        "ships": {"file": "ships.csv"},
+        "fleet": {"text": "["}
+      },
+      "error": {"input": "fleet", "contains": "Expecting value"}
+    },
+    {
+      "name": "Fleetview JSON must be an array",
+      "inputs": {
+        "ships": {"file": "ships.csv"},
+        "fleet": {"text": "{}"}
+      },
+      "error": {"input": "fleet", "contains": "Fleetview export must be an array"}
+    },
+    {
+      "name": "saved chains JSON must have a chains array",
+      "inputs": {
+        "ships": {"file": "ships.csv"},
+        "chains": {"text": "{}"}
+      },
+      "error": {"input": "chains", "contains": "Saved chains export must contain a chains array"}
+    }
+  ]
+}

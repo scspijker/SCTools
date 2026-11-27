@@ -1,0 +1,102 @@
+[
+  {
+    "name": "600i Explorer",
+    "type": "ship"
+  },
+  {
+    "name": "arrastra",
+    "type": "ship"
+  },
+  {
+    "name": "Arrow",
+    "type": "ship"
+  },
+  {
+    "name": "asgard",
+    "type": "ship"
+  },
+  {
+    "name": "atls",
+    "type": "ship"
+  },
+  {
+    "name": "Carrack",
+    "type": "ship"
+  },
+  {
+    "name": "Caterpillar",
+    "type": "ship"
+  },
+  {
+    "name": "Cyclone",
+    "type": "ship"
+  },
+  {
+    "name": "Eclipse",
+    "type": "ship"
+  },
+  {
+    "name": "G12",
+    "type": "ship"
+  },
+  {
+    "name": "guardian qi",
+    "type": "ship"
+  },
+  {
+    "name": "hermes",
+    "type": "ship"
+  },
+  {
+    "name": "L-22 Alpha Wolf",
+    "type": "ship"
+  },
+  {
+    "name": "L-22 Alpha Wolf",
+    "type": "ship"
+  },
+  {
+    "name": "m80",
+    "type": "ship"
+  },
+  {
+    "name": "Mantis",
+    "type": "ship"
+  },
+  {
+    "name": "Mole",
+    "type": "ship"
+  },
+  {
+    "name": "moth",
+    "type": "ship"
+  },
+  {
+    "name": "Nomad",
+    "type": "ship"
+  },
+  {
+    "name": "Odyssey",
+    "type": "ship"
+  },
+  {
+    "name": "Perseus",
+    "type": "ship"
+  },
+  {
+    "name": "Pioneer",
+    "type": "ship"
+  },
+  {
+    "name": "RAFT",
+    "type": "ship"
+  },
+  {
+    "name": "Railen",
+    "type": "ship"
+  },
+  {
+    "name": "Reliant Kore",
+    "type": "ship"
+  }
+]

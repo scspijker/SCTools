@@ -1,0 +1,256 @@
+{
+  "catalog": {
+    "source": "User's Markdown example; Caterpillar/Nomad from RSI loaner entitlements; G12 from RSI Included Vessels. Seed data only; not live verified.",
+    "checked_at": "2026-11-27",
+    "seed": true,
+    "ships": [
+      {
+        "name": "600i Explorer",
+        "flight_ready": true,
+        "display": "Origin 600i Explorer",
+        "type": "Exploration",
+        "focus": "Expedition"
+      },
+      {
+        "name": "Arrastra",
+        "flight_ready": false,
+        "display": "RSI Arrastra",
+        "type": "industrial",
+        "focus": "Mining / Refining"
+      },
+      {
+        "name": "Arrow",
+        "flight_ready": true,
+        "display": "Anvil Arrow",
+        "type": "Combat",
+        "focus": "Light Fighter"
+      },
+      {
+        "name": "Asgard",
+        "flight_ready": true,
+        "display": "Anvil Asgard",
+        "type": "Combat",
+        "focus": "Dropship"
+      },
+      {
+        "name": "ATLS",
+        "flight_ready": true,
+        "display": "Argo ATLS",
+        "type": "Ground",
+        "focus": "Cargo"
+      },
+      {
+        "name": "Carrack",
+        "flight_ready": true,
+        "display": "Anvil Carrack",
+        "type": "Exploration",
+        "focus": "Expedition"
+      },
+      {
+        "name": "Caterpillar",
+        "flight_ready": true,
+        "display": "Drake Caterpillar",
+        "type": "Transporter",
+        "focus": "Medium Freight"
+      },
+      {
+        "name": "Cyclone",
+        "flight_ready": true,
+        "display": "Tumbril Cyclone",
+        "type": "Combat",
+        "focus": "Passenger"
+      },
+      {
+        "name": "Eclipse",
+        "flight_ready": true,
+        "display": "Aegis Eclipse",
+        "type": "Combat",
+        "focus": "Stealth Bomber"
+      },
+      {
+        "name": "G12",
+        "flight_ready": false,
+        "display": "Origin G12",
+        "type": "ground",
+        "focus": "Touring"
+      },
+      {
+        "name": "Guardian Qi",
+        "flight_ready": true,
+        "display": "Mirai Guardian QI",
+        "type": "Combat",
+        "focus": "Interdiction"
+      },
+      {
+        "name": "Hermes",
+        "flight_ready": true,
+        "display": "RSI Hermes",
+        "type": "Transporter",
+        "focus": "Medium Freight"
+      },
+      {
+        "name": "L-22 Alpha Wolf",
+        "flight_ready": true,
+        "display": "Kruger L-22 Alpha Wolf",
+        "type": "Combat",
+        "focus": "Light Fighter"
+      },
+      {
+        "name": "M80",
+        "flight_ready": true,
+        "display": "Origin M80",
+        "type": "Combat",
+        "focus": "Heavy Fighter"
+      },
+      {
+        "name": "Mantis",
+        "flight_ready": true,
+        "display": "RSI Mantis",
+        "type": "Combat",
+        "focus": "Interdiction"
+      },
+      {
+        "name": "MOLE",
+        "flight_ready": true,
+        "display": "Argo MOLE",
+        "type": "Industrial",
+        "focus": "Medium Mining"
+      },
+      {
+        "name": "MOTH",
+        "flight_ready": true,
+        "display": "Argo MOTH",
+        "type": "Industrial",
+        "focus": "Medium Salvage"
+      },
+      {
+        "name": "Nomad",
+        "flight_ready": true,
+        "display": "Consolidated Outland Nomad",
+        "type": "Transporter",
+        "focus": "Starter / Light Freight"
+      },
+      {
+        "name": "Odyssey",
+        "flight_ready": false,
+        "display": "MISC Odyssey",
+        "type": "exploration",
+        "focus": "Expedition"
+      },
+      {
+        "name": "Perseus",
+        "flight_ready": true,
+        "display": "RSI Perseus",
+        "type": "Combat",
+        "focus": "Heavy Gunship"
+      },
+      {
+        "name": "Pioneer",
+        "flight_ready": true,
+        "display": "Consolidated Outland Pioneer",
+        "type": "multi",
+        "focus": "Heavy Construction"
+      },
+      {
+        "name": "RAFT",
+        "flight_ready": true,
+        "display": "Argo RAFT",
+        "type": "Transporter",
+        "focus": "Medium Freight"
+      },
+      {
+        "name": "Railen",
+        "flight_ready": true,
+        "display": "Gatac Railen",
+        "type": "Transporter",
+        "focus": "Medium Freight"
+      },
+      {
+        "name": "Reliant Kore",
+        "flight_ready": true,
+        "display": "MISC Reliant Kore",
+        "type": "Transporter",
+        "focus": "Starter / Light Freight"
+      },
+      {
+        "name": "Hull C",
+        "display": "MISC Hull C",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Transporter",
+        "focus": "Heavy Freight"
+      },
+      {
+        "name": "Liberator",
+        "display": "Anvil Liberator",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Transporter",
+        "focus": "Light Carrier"
+      },
+      {
+        "name": "Polaris",
+        "display": "RSI Polaris",
+        "flight_ready": true,
+        "production_status": "flight-ready",
+        "type": "Combat",
+        "focus": "Corvette"
+      }
+    ]
+  },
+  "loaner_matrix": {
+    "source": "https://support.robertsspaceindustries.com/hc/en-us/articles/360003093114-Loaner-Ship-Matrix",
+    "updated_at": "2026-11-12",
+    "checked_at": "2026-11-27 (public article checked; partial transcription)",
+    "partial": true,
+    "rows": [
+      {
+        "ship": "600i Explorer and Executive",
+        "loaners": [
+          "Cyclone"
+        ]
+      },
+      {
+        "ship": "Arrastra",
+        "loaners": [
+          "Mole",
+          "Arrow"
+        ]
+      },
+      {
+        "ship": "Mantis",
+        "loaners": [
+          "Guardian QI"
+        ]
+      },
+      {
+        "ship": "Odyssey",
+        "loaners": [
+          "Carrack",
+          "Reliant Kore"
+        ]
+      },
+      {
+        "ship": "Pioneer",
+        "loaners": [
+          "Caterpillar",
+          "Nomad"
+        ]
+      }
+    ]
+  },
+  "included_vessels": {
+    "source": "https://support.robertsspaceindustries.com/hc/en-us/articles/4408770370455-Included-Vessels-Snub-Fighters-and-Rovers",
+    "checked_at": "2026-11-27T12:02:39+00:00",
+    "updated_at": "2026-10-20",
+    "partial": true,
+    "rows": [
+      {
+        "ship": "600i Explorer",
+        "vessels": [
+          "G12"
+        ]
+      }
+    ]
+  }
+}
