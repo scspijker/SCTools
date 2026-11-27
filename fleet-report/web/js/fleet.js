@@ -61,12 +61,12 @@ export function buildFleet(pledges, fleet, snapshot, registry) {
       concepts.push(item);
     } else if (ready == null) {
       review.push(`${registry.display(name)}: flight readiness unknown; excluded from available ships.`);
-    } else if (fleet !== null && !fleetCounts.has(ship)) {
-      review.push(`${registry.display(name)}: flight-ready pledge absent from Fleetview; excluded pending review.`);
     } else {
       available.push(item);
       const observed = fleetCounts.get(ship);
-      if (fleet !== null && observed < count) {
+      if (fleet !== null && !fleetCounts.has(ship)) {
+        review.push(`${registry.display(name)}: flight-ready pledge absent from Fleetview; included based on Ships CSV.`);
+      } else if (fleet !== null && observed < count) {
         review.push(`${registry.display(name)}: CSV has ${count} pledges but Fleetview has ${observed} entries; used pledge quantity.`);
       }
     }

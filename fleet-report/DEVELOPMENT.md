@@ -129,8 +129,9 @@ change its category for everyone after refreshing.
 - Loaners are matched directly to current pledged parent ships. Shared loaner
   models count once. Independently pledged models remain pledges and their count
   is not inflated with additional loaner copies. Loaners are not expanded recursively.
-- With a Fleetview export, expected loaners and ready pledges absent from Fleetview are
-  withheld and flagged. Unmatched Fleetview-only entries are also flagged.
+- With a Fleetview export, ready pledges absent from Fleetview remain listed based on
+  the Ships CSV and are flagged. Expected loaners absent from Fleetview are withheld
+  and flagged; unmatched Fleetview-only entries are also flagged.
 - Without a Fleetview export, loaners are expected entitlements, not confirmation from
   your account or in-game inventory. A valid game package is required for loaners.
 - Known concepts stay under Owned Concepts even when present in Fleetview.

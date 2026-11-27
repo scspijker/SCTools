@@ -86,12 +86,25 @@ test("large numeric and string pledge IDs match exactly, and shared starters sta
   assert.doesNotMatch(report.markdown, /same starting pledge/);
 });
 
-test("explicitly empty Fleetview withholds a ready pledge instead of treating the export as absent", () => {
+test("an incomplete Fleetview retains a ready pledge and flags the mismatch", () => {
   const report = generateReport({
     ships: parseShips("name,place\nEclipse,hangar"),
     fleet: parseFleet("[]"),
     snapshot,
   });
-  assert.match(report.markdown, /flight-ready pledge absent from Fleetview/);
+  assert.match(report.markdown, /- Aegis Eclipse/);
+  assert.match(report.markdown, /flight-ready pledge absent from Fleetview; included based on Ships CSV/);
   assert.doesNotMatch(report.markdown, /No Fleetview supplied/);
+});
+
+test("hangar ships remain available when Fleetview contains chain targets instead", () => {
+  const publicSnapshot = JSON.parse(readFileSync(new URL("../../web/data/ship-data.json", import.meta.url)));
+  const report = generateReport({
+    ships: parseShips("name,place\nConstellation Mk V Centaurus,hangar\nVulture,hangar\nSkylark,hangar"),
+    fleet: parseFleet('[{"name":"galaxy","type":"ship"},{"name":"skylark","type":"ship"}]'),
+    snapshot: publicSnapshot,
+  });
+  assert.match(report.markdown, /- RSI Constellation Mk V Centaurus/);
+  assert.match(report.markdown, /- Drake Vulture/);
+  assert.match(report.markdown, /RSI Galaxy: Fleetview-only entry/);
 });
